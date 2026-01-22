@@ -1,0 +1,439 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{2C8BD5EC-1001-4FD4-8A97-0CB66B5F9716}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CLOTH_STORE</RootNamespace>
+    <AssemblyName>CLOTH_STORE</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="accountdetails.aspx" />
+    <Content Include="ACOUNTDETAILS.aspx" />
+    <Content Include="ADMINHOME.aspx" />
+    <Content Include="ADMINREGISTRATION.aspx" />
+    <Content Include="CATEGORY.aspx" />
+    <Content Include="Connected Services\PAYINGSERVICE\CLOTH_STORE.PAYINGSERVICE.CompositeType.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <None Include="Connected Services\PAYINGSERVICE\Service.disco" />
+    <None Include="Connected Services\PAYINGSERVICE\configuration91.svcinfo" />
+    <None Include="Connected Services\PAYINGSERVICE\configuration.svcinfo" />
+    <None Include="Connected Services\PAYINGSERVICE\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <Content Include="Connected Services\UPDATESERVICE\CLOTH_STORE.UPDATESERVICE.CompositeType.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Content>
+    <None Include="Connected Services\UPDATESERVICE\Service.disco" />
+    <None Include="Connected Services\UPDATESERVICE\configuration91.svcinfo" />
+    <None Include="Connected Services\UPDATESERVICE\configuration.svcinfo" />
+    <None Include="Connected Services\UPDATESERVICE\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <Content Include="css\ajax-loader.gif" />
+    <Content Include="css\normalize.css" />
+    <Content Include="css\vendor.css" />
+    <Content Include="EDITPRODUCT.aspx" />
+    <Content Include="EDIT_CATEGORY.aspx" />
+    <Content Include="FEEDBACKSEND.aspx" />
+    <Content Include="icomoon\fonts\icomoon.svg" />
+    <Content Include="icomoon\icomoon.css" />
+    <Content Include="icomoon\Read Me.txt" />
+    <Content Include="images.jpg" />
+    <Content Include="images\app-store.jpg" />
+    <Content Include="images\chocolat\close.png" />
+    <Content Include="images\chocolat\fullscreen-black.png" />
+    <Content Include="images\chocolat\fullscreen.png" />
+    <Content Include="images\chocolat\left.png" />
+    <Content Include="images\chocolat\loader.gif" />
+    <Content Include="images\chocolat\right.png" />
+    <Content Include="images\client-image1.png" />
+    <Content Include="images\client-image2.png" />
+    <Content Include="images\client-image3.png" />
+    <Content Include="images\client-image4.png" />
+    <Content Include="images\client-image5.png" />
+    <Content Include="images\curly-divider.svg" />
+    <Content Include="images\default.png" />
+    <Content Include="images\device.png" />
+    <Content Include="images\google-play.jpg" />
+    <Content Include="images\item.png" />
+    <Content Include="images\item1.png" />
+    <Content Include="images\item3.png" />
+    <Content Include="images\item4.png" />
+    <Content Include="images\item5.png" />
+    <Content Include="images\leaf.png" />
+    <Content Include="images\main-banner1.jpg" />
+    <Content Include="images\main-banner2.jpg" />
+    <Content Include="images\main-logo.png" />
+    <Content Include="images\ns-arrow-right.svg" />
+    <Content Include="images\pattern1.png" />
+    <Content Include="images\pattern2.png" />
+    <Content Include="images\post-img1.jpg" />
+    <Content Include="images\post-img2.jpg" />
+    <Content Include="images\post-img3.jpg" />
+    <Content Include="images\product-item1.jpg" />
+    <Content Include="images\product-item2.jpg" />
+    <Content Include="images\product-item3.jpg" />
+    <Content Include="images\product-item4.jpg" />
+    <Content Include="images\product-item5.jpg" />
+    <Content Include="images\product-item6.jpg" />
+    <Content Include="images\product-item7.jpg" />
+    <Content Include="images\product-item8.jpg" />
+    <Content Include="images\single-image.jpg" />
+    <Content Include="images\tab-item1.jpg" />
+    <Content Include="images\tab-item2.jpg" />
+    <Content Include="images\tab-item3.jpg" />
+    <Content Include="images\tab-item4.jpg" />
+    <Content Include="images\tab-item5.jpg" />
+    <Content Include="images\tab-item6.jpg" />
+    <Content Include="images\tab-item7.jpg" />
+    <Content Include="images\tab-item8.jpg" />
+    <Content Include="index.html" />
+    <Content Include="js\jquery-1.11.0.min.js" />
+    <Content Include="js\modernizr.js" />
+    <Content Include="js\plugins.js" />
+    <Content Include="js\script.js" />
+    <Content Include="js\slideNav.js" />
+    <Content Include="js\slideNav.min.js" />
+    <Content Include="LOGIN.aspx" />
+    <Content Include="PAYMENT.aspx" />
+    <Content Include="PRODUCTS.aspx" />
+    <Content Include="readme.txt" />
+    <Content Include="replay_feeeback.aspx" />
+    <Content Include="screenshot-1081-1709717744322-compressed.png" />
+    <Content Include="style.css" />
+    <Content Include="USERHOME.aspx" />
+    <Content Include="USERREGISTRATION.aspx" />
+    <Content Include="viewbill.aspx" />
+    <Content Include="viewcart.aspx" />
+    <Content Include="VIEWFEEDBACK.aspx" />
+    <Content Include="VIEWPRODUCT.aspx" />
+    <Content Include="VIEWSINGLEPRODUCT.aspx" />
+    <Content Include="VIEWSTATUS.aspx" />
+    <Content Include="VIEW_USER.aspx" />
+    <Content Include="Web.config" />
+    <Content Include="WebForm1.aspx" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="accountdetails.aspx.cs">
+      <DependentUpon>accountdetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="accountdetails.aspx.designer.cs">
+      <DependentUpon>accountdetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ACOUNTDETAILS.aspx.cs">
+      <DependentUpon>ACOUNTDETAILS.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ACOUNTDETAILS.aspx.designer.cs">
+      <DependentUpon>ACOUNTDETAILS.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ADMINHOME.aspx.cs">
+      <DependentUpon>ADMINHOME.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ADMINHOME.aspx.designer.cs">
+      <DependentUpon>ADMINHOME.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ADMINREGISTRATION.aspx.cs">
+      <DependentUpon>ADMINREGISTRATION.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ADMINREGISTRATION.aspx.designer.cs">
+      <DependentUpon>ADMINREGISTRATION.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CATEGORY.aspx.cs">
+      <DependentUpon>CATEGORY.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CATEGORY.aspx.designer.cs">
+      <DependentUpon>CATEGORY.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CLOTH.Master.cs">
+      <DependentUpon>CLOTH.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CLOTH.Master.designer.cs">
+      <DependentUpon>CLOTH.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Connected Services\PAYINGSERVICE\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="Connected Services\UPDATESERVICE\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="CONNECTIONCLS.cs" />
+    <Compile Include="EDITPRODUCT.aspx.cs">
+      <DependentUpon>EDITPRODUCT.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EDITPRODUCT.aspx.designer.cs">
+      <DependentUpon>EDITPRODUCT.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EDIT_CATEGORY.aspx.cs">
+      <DependentUpon>EDIT_CATEGORY.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EDIT_CATEGORY.aspx.designer.cs">
+      <DependentUpon>EDIT_CATEGORY.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="FEEDBACKSEND.aspx.cs">
+      <DependentUpon>FEEDBACKSEND.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="FEEDBACKSEND.aspx.designer.cs">
+      <DependentUpon>FEEDBACKSEND.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LOGIN.aspx.cs">
+      <DependentUpon>LOGIN.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LOGIN.aspx.designer.cs">
+      <DependentUpon>LOGIN.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PAYMENT.aspx.cs">
+      <DependentUpon>PAYMENT.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PAYMENT.aspx.designer.cs">
+      <DependentUpon>PAYMENT.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PRODUCTS.aspx.cs">
+      <DependentUpon>PRODUCTS.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PRODUCTS.aspx.designer.cs">
+      <DependentUpon>PRODUCTS.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="replay_feeeback.aspx.cs">
+      <DependentUpon>replay_feeeback.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="replay_feeeback.aspx.designer.cs">
+      <DependentUpon>replay_feeeback.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="USERHOME.aspx.cs">
+      <DependentUpon>USERHOME.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="USERHOME.aspx.designer.cs">
+      <DependentUpon>USERHOME.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="USERREGISTRATION.aspx.cs">
+      <DependentUpon>USERREGISTRATION.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="USERREGISTRATION.aspx.designer.cs">
+      <DependentUpon>USERREGISTRATION.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="viewbill.aspx.cs">
+      <DependentUpon>viewbill.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="viewbill.aspx.designer.cs">
+      <DependentUpon>viewbill.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="viewcart.aspx.cs">
+      <DependentUpon>viewcart.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="viewcart.aspx.designer.cs">
+      <DependentUpon>viewcart.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="VIEWFEEDBACK.aspx.cs">
+      <DependentUpon>VIEWFEEDBACK.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="VIEWFEEDBACK.aspx.designer.cs">
+      <DependentUpon>VIEWFEEDBACK.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="VIEWPRODUCT.aspx.cs">
+      <DependentUpon>VIEWPRODUCT.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="VIEWPRODUCT.aspx.designer.cs">
+      <DependentUpon>VIEWPRODUCT.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="VIEWSINGLEPRODUCT.aspx.cs">
+      <DependentUpon>VIEWSINGLEPRODUCT.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="VIEWSINGLEPRODUCT.aspx.designer.cs">
+      <DependentUpon>VIEWSINGLEPRODUCT.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="VIEWSTATUS.aspx.cs">
+      <DependentUpon>VIEWSTATUS.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="VIEWSTATUS.aspx.designer.cs">
+      <DependentUpon>VIEWSTATUS.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="VIEW_USER.aspx.cs">
+      <DependentUpon>VIEW_USER.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="VIEW_USER.aspx.designer.cs">
+      <DependentUpon>VIEW_USER.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WebForm1.aspx.cs">
+      <DependentUpon>WebForm1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="WebForm1.aspx.designer.cs">
+      <DependentUpon>WebForm1.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="CLOTH.Master" />
+    <Content Include="icomoon\fonts\icomoon.eot" />
+    <Content Include="icomoon\fonts\icomoon.ttf" />
+    <Content Include="icomoon\fonts\icomoon.woff" />
+    <Content Include="icomoon\selection.json" />
+    <None Include="Connected Services\PAYINGSERVICE\Service.wsdl" />
+    <None Include="Connected Services\PAYINGSERVICE\Service.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\PAYINGSERVICE\Service1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\PAYINGSERVICE\Service2.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\UPDATESERVICE\Service.wsdl" />
+    <None Include="Connected Services\UPDATESERVICE\Service.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\UPDATESERVICE\Service1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\UPDATESERVICE\Service2.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="CATEGORYPHOTO\" />
+    <Folder Include="PRODUCTPHOTO\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadataStorage Include="Connected Services\PAYINGSERVICE\" />
+    <WCFMetadataStorage Include="Connected Services\UPDATESERVICE\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>52911</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:52911/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
